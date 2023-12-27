@@ -13,7 +13,7 @@
 #### Endpoint
 `GET /profile/auth/logout`
 #### Header
-`Authorization Bearer {token}`
+`Authorization: Bearer {token}`
 #### Response
 `STATUS Codes: 200 OK`
 > 
@@ -24,7 +24,7 @@
 #### Endpoint
 `GET /profile/users/`
 #### Header
-`Authorization Bearer {token}`
+`Authorization: Bearer {token}`
 #### Response
 `STATUS Codes: 200 OK, 404 Not Found`
 > 
@@ -36,7 +36,7 @@
 #### params
 `{username}` (string, required): The unique identifier of the user.
 #### Header
-`Authorization Bearer {token}`
+`Authorization: Bearer {token}`
 #### Response
 `STATUS Codes: 200 OK, 404 Not Found`
 > 
@@ -60,7 +60,7 @@
 #### params
 `{username}` (string, required): The unique identifier of the user.
 #### Header
-`Authorization Bearer {token}`
+`Authorization: Bearer {token}`
 `STATUS Codes: 204 No Content, 400 Bad Request`
 > 
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/del-res.png)
@@ -71,7 +71,7 @@
 #### params
 `{username}` (string, required): The unique identifier of the user.
 #### Header
-`Authorization Bearer {token}`
+`Authorization: Bearer {token}`
 #### Body
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/update-req1.png)
 #### Response
@@ -102,7 +102,7 @@
 #### Endpoint
 `POST /profile/users/`
 #### Header
-`Authorization Bearer {token}`
+`Authorization: Bearer {token}`
 #### Body
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/s-req1.png)
 #### Response
