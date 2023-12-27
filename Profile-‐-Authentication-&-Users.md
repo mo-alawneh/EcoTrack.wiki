@@ -5,9 +5,15 @@
 #### Body
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/login-req.png)
 #### Response
-`STATUS Codes: 200 OK, 401 Unauthorized`
+`STATUS Codes: 200 OK`
 > 
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/login-res.png)
+`STATUS Codes: 401 Unauthorized`
+>
+![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/auth-res2.png)
+`STATUS Codes: 401 Unauthorized`
+>
+![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/auth-res.png)
 
 ## **Logout**
 #### Endpoint
@@ -143,3 +149,5 @@
 `STATUS Codes: 200 OK`
 > 
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/forget.png)
+#### Sample Email Message 
+![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/forget-email.png)
