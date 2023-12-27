@@ -50,4 +50,3 @@
 `STATUS Codes: 200 OK`
 > 
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/rate2-res.png)
-## Classify The Users Based On Their Rating
