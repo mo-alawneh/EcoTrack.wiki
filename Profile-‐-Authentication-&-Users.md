@@ -1,7 +1,7 @@
 # **Authentication**
 ## **Login**
 #### Endpoint 
-`POST/profile/auth/login`
+`POST /profile/auth/login`
 #### Body
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/login-req.png)
 #### Response
