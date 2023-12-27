@@ -8,9 +8,11 @@
 `STATUS Codes: 200 OK`
 > 
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/login-res.png)
+>
 `STATUS Codes: 401 Unauthorized`
 >
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/auth-res2.png)
+>
 `STATUS Codes: 401 Unauthorized`
 >
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/auth-res.png)
@@ -149,5 +151,3 @@
 `STATUS Codes: 200 OK`
 > 
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/forget.png)
-#### Sample Email Message 
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/forget-email.png)
