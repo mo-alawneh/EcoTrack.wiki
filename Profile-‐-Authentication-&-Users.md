@@ -113,7 +113,7 @@
 #### Body
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/s-req4.png)
 #### Response
-`STATUS Codes: 200 OK`
+`STATUS Codes: 404 Not Found`
 > 
 ![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/s-res4.png)
 #### Body
@@ -127,7 +127,7 @@
 #### Endpoint
 `GET /profile/users/new-password`
 #### Body
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/forget-req.png)
+![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/foreget-req.png)
 #### Response
 `STATUS Codes: 200 OK`
 > 
