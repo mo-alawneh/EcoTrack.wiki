@@ -1,4 +1,4 @@
-# **_Authentication _**
+# **Authentication **
 ## **Login**
 ### Endpoint 
 `POST /profile/auth/login`
