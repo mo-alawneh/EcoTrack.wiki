@@ -208,7 +208,6 @@
 
 #### Response
 `STATUS Codes: 204 No Content`
-```
 
 ## Update An Issue
 
