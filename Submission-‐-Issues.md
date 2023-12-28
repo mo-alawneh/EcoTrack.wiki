@@ -161,7 +161,7 @@
 
 #### Endpoint 
 
-`POST /data-collection/issues`
+`POST /submission/issues`
 
 #### Header
 
