@@ -3,6 +3,8 @@
 ## Add A New Env-Data
 #### Endpoint
 `POST /data-collection/env-data`
+#### Header
+`Authorization: Bearer {token}`
 #### Body
 ```json
 {
@@ -44,6 +46,8 @@
 ## Add A Env-Data using Excel Sheet
 #### Endpoint
 `POST /data-collection/env-data/excel-sheet`
+#### Header
+`Authorization: Bearer {token}`
 #### Body
 ```json
 {
@@ -69,6 +73,8 @@
 {
     "error": "You cannot add to a dirty type!"
 }
+
+
 ```
 
 ## Get All Env-Data
@@ -110,5 +116,36 @@
 ```json
 {
     "message": "No records found!"
+}
+```
+
+## Get All Env-Data
+#### Endpoint
+`GET /data-collection/env-data/{username}`
+#### Header
+`Authorization: Bearer {token}`
+#### Response
+`STATUS Codes: 200 OK`
+```json
+[
+    {
+        "id": "a3847f4b-2b9d-424e-9bd0-56bd7ec4e62e",
+        "username": "mo-alawneh",
+        "type": 10,
+        "value": 14,
+        "source": 1,
+        "description": "Winter is comming!",
+        "collected_date_time": "2022-04-14T21:00:00.000Z",
+        "added_date": "2023-12-27T22:00:00.000Z",
+        "country": "Palestine",
+        "city": "Nablus",
+        "town": "Asira"
+    }
+]
+```
+`STATUS Codes: 404 Not Found`
+```json
+{
+    "message": "User has no records!"
 }
 ```
