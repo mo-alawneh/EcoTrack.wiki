@@ -1,6 +1,6 @@
 # **Resources**
 
-## Get All Issues
+## Get All Resources
 
 #### Endpoint 
 `GET /submission/resources`
