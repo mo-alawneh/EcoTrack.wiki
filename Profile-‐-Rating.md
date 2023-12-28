@@ -1,4 +1,3 @@
-# **Rating**
 ## Rate A User
 #### Endpoint 
 `POST /profile/rating`
