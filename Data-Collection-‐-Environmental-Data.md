@@ -1,5 +1,3 @@
-# Environmental Data
-
 ## Add A New Env-Data
 #### Endpoint
 `POST /data-collection/env-data`
