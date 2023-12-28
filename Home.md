@@ -35,6 +35,8 @@ Eco-Track is a RESTful API designed for eco-tracking, offering a comprehensive s
 * Stats
 * Reports
 
+### Enums
+
 # Installation
 ```cmd
 git clone https://github.com/mo-alawneh/EcoTrack.git
