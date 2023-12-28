@@ -3,7 +3,7 @@
 `GET /reports/{username}`
 
 #### Params
-`id: (number, required) The ID of the type`
+`username: (string, required) The identification of the user`
 
 #### Header
 `Authorization: Bearer {token}`
