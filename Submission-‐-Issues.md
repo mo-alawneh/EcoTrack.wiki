@@ -222,6 +222,7 @@
 `Authorization: Bearer {token}`
 
 #### Body
+```json
 {
     "name" : "Deforestation",
     "location" : {
@@ -229,7 +230,7 @@
     },
     "assessment" : 2
 }
-
+```
 #### Response
 `STATUS Codes: 200 OK`
 ```json 
@@ -257,12 +258,14 @@
 `Authorization: Bearer {token}`
 
 #### Body
+```json
 {
     "location" : {
         "country" : "Palestine"
     },
     "assessment" : 2
 }
+```
 #### Response
 `STATUS Codes: 200 OK`
 ```json 
