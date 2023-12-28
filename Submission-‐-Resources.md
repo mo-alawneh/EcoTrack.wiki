@@ -175,10 +175,12 @@
 `Authorization: Bearer {token}`
 
 #### Body
+```json
 {
     "title" : "A.I. in Eco-Systems",
     "description" : "A trending article in usage of A.I. eco-system enchancment"
 }
+```
 
 #### Response
 `STATUS Codes: 200 OK`
@@ -197,10 +199,12 @@
 `Authorization: Bearer {token}`
 
 #### Body
+```json
 {
     "title" : "A.I. in Eco-Systems",
     "username" : "mo-alawneh"
 }
+```
 
 #### Response
 `STATUS Codes: 200 OK`
