@@ -3,19 +3,30 @@
 #### Endpoint 
 `POST /profile/auth/login`
 #### Body
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/login-req.png)
+```json
+{
+    "username": "najat-mansour",
+    "password": "Najat12003$"
+}
+```
 #### Response
 `STATUS Codes: 200 OK`
-> 
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/login-res.png)
->
+```json
+{
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3MDM3MjkzNzIsImV4cCI6MTcwMzczNjU3Mn0.oU3fsini19DS_BKpJ_4LZ3xENPiL4rMSrYCdJCQ1C04"
+}
+```
 `STATUS Codes: 401 Unauthorized`
->
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/auth-res2.png)
->
-`STATUS Codes: 401 Unauthorized`
->
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/auth-res.png)
+```json
+{
+    "error": "Invalid username!"
+}
+```
+```json
+{
+    "error": "Invalid password!"
+}
+```
 
 ## **Logout**
 #### Endpoint
@@ -24,8 +35,11 @@
 `Authorization: Bearer {token}`
 #### Response
 `STATUS Codes: 200 OK`
-> 
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/logout-res.png)
+```json
+{
+    "message": "Logout successfully"
+}
+```
 
 # **Users**
 ## Get All Users
@@ -34,21 +48,105 @@
 #### Header
 `Authorization: Bearer {token}`
 #### Response
-`STATUS Codes: 200 OK, 404 Not Found`
-> 
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/getall-req.png)
+`STATUS Codes: 200 OK`
+```json
+[
+    {
+        "username": "mo-alawneh",
+        "first_name": "Mohammad",
+        "middle_name": "Abd-Allateef",
+        "last_name": "Alawneh",
+        "email": "mo.a.alawneh@gmail.com",
+        "country": "Palestine",
+        "city": "Jenin",
+        "permission": 1,
+        "category": 1,
+        "birth_date": "2002-06-23T21:00:00.000Z",
+        "joined_at": "2023-12-22T22:00:00.000Z",
+        "score": 0
+    },
+    {
+        "username": "najat-mansour",
+        "first_name": "Najaat",
+        "middle_name": "Smaeer",
+        "last_name": "Mamsour",
+        "email": "s12028067@stu.najah.edu",
+        "country": "Palestine",
+        "city": "Nablus",
+        "permission": 1,
+        "category": 1,
+        "birth_date": "2003-01-26T22:00:00.000Z",
+        "joined_at": "2023-12-26T22:00:00.000Z",
+        "score": 0
+    },
+    {
+        "username": "test-user",
+        "first_name": "Najat",
+        "middle_name": "Smaeer",
+        "last_name": "Mamsour",
+        "email": "s12028099@stu.najah.edu",
+        "country": "Palestine",
+        "city": "Nablus",
+        "permission": 2,
+        "category": 2,
+        "birth_date": "2003-01-27T22:00:00.000Z",
+        "joined_at": "2023-12-27T22:00:00.000Z",
+        "score": 0
+    },
+    {
+        "username": "test-user2",
+        "first_name": "Najat",
+        "middle_name": "Smaeer",
+        "last_name": "Mamsour",
+        "email": "s12028099@stu.najah.edu",
+        "country": "Palestine",
+        "city": "Nablus",
+        "permission": 2,
+        "category": 2,
+        "birth_date": "2003-01-27T22:00:00.000Z",
+        "joined_at": "2023-12-27T22:00:00.000Z",
+        "score": 0
+    }
+]
+```
+`STATUS Codes: 404 Not Found`
+```json
+{
+     "message" : "There are no users!"
+}
+```
 
 ## Get User By Username
 #### Endpoint
 `GET /profile/users/{username}`
-#### params
+#### Params
 `{username}` (string, required): The unique identifier of the user.
 #### Header
 `Authorization: Bearer {token}`
 #### Response
 `STATUS Codes: 200 OK, 404 Not Found`
-> 
-![](https://github.com/mo-alawneh/EcoTrack/blob/main/Screenshots/get1-req.png)
+```json
+{
+    "username": "mo-alawneh",
+    "first_name": "Mohammad",
+    "middle_name": "Abd-Allateef",
+    "last_name": "Alawneh",
+    "email": "mo.a.alawneh@gmail.com",
+    "country": "Palestine",
+    "city": "Jenin",
+    "permission": 1,
+    "category": 1,
+    "birth_date": "2002-06-23T21:00:00.000Z",
+    "joined_at": "2023-12-22T22:00:00.000Z",
+    "score": 0
+}
+```
+`STATUS Codes: 404 Not Found`
+```json
+{
+    "message": "User not found!"
+}
+```
 
 ## Register A New User
 #### Endpoint
