@@ -40,24 +40,6 @@
 }
 ```
 
-## Get Top Rated Users
-#### Endpoint 
-`GET /profile/rating/top`
-#### Response
-`STATUS Codes: 200 OK`
-```json
-[
-    {
-        "rated_username": "mo-alawneh",
-        "average_rating": "4.0000"
-    },
-    {
-        "rated_username": "najat-mansour",
-        "average_rating": "4.0000"
-    }
-]
-```
-
 ## Classify Users Based On Rating
 #### Endpoint 
 `GET /profile/rating/classes`
