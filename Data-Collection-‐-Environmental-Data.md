@@ -2,43 +2,113 @@
 
 ## Add A New Env-Data
 #### Endpoint
-`POST /data-collection/env-data/{username}`
-#### Params
-`{username} (string, required): The unique identifier of the user`
+`POST /data-collection/env-data`
 #### Body
 ```json
 {
-    "name" : {
-        "firstName" : "Najat",
-        "middleName" : "Smaeer",
-        "lastName" : "Mamsour"
+    "username" : "mo-alawneh",
+    "data" : {
+        "type" : 10,
+        "value" : 3,
+        "source" : 1,
+        "description" : "A sample of wind speed in winter!"
     },
-    "email" : "s12028099@stu.najah.edu",
-    "password" : "Najat12003$",
-    "birthDate" : "2003-01-28",
-    "permission" : 2,
-    "category" : 2,
+    "collectedDateTime" : "2022-04-15 : 22:01:22",
     "location" : {
         "country" : "Palestine",
-        "city" : "Nablus"
+        "city" : "Jenin",
+        "town" : "Jaba'"
     }
-}    
+}
 ```
 #### Response
 `STATUS Codes: 201 Created`
 ```json
 {
-    "message": "User is registered successfully!"
+    "message": "The recored has been added successfully! "
 }
 ```
 `STATUS Codes: 400 Bad Request`
 ```json
 {
-    "error": "Username is already used!"
+    "error": "Invalid source!"
 }
 ```
+`STATUS Codes: 400 Bad Request`
 ```json
 {
-    "error": "Weak Password"
+    "error": "You cannot add to a dirty type!"
+}
+```
+
+## Add A Env-Data using Excel Sheet
+#### Endpoint
+`POST /data-collection/env-data/excel-sheet`
+#### Body
+```json
+{
+    "username" : "mo-alawneh",
+    "path" : "resources\\data.xlsx"
+}
+```
+#### Response
+`STATUS Codes: 201 Created`
+```json
+{
+    "message": "The recored has been added successfully! "
+}
+```
+`STATUS Codes: 400 Bad Request`
+```json
+{
+    "error": "Invalid source!"
+}
+```
+`STATUS Codes: 400 Bad Request`
+```json
+{
+    "error": "You cannot add to a dirty type!"
+}
+```
+
+## Get All Env-Data
+#### Endpoint
+`GET /data-collection/env-data`
+#### Response
+`STATUS Codes: 200 OK`
+```json
+[
+    {
+        "id": "a3847f4b-2b9d-424e-9bd0-56bd7ec4e62e",
+        "username": "mo-alawneh",
+        "type": 10,
+        "value": 14,
+        "source": 1,
+        "description": "Winter is comming!",
+        "collected_date_time": "2022-04-14T21:00:00.000Z",
+        "added_date": "2023-12-27T22:00:00.000Z",
+        "country": "Palestine",
+        "city": "Nablus",
+        "town": "Asira"
+    },
+    {
+        "id": "f393b688-72ed-447e-a761-9e59aeff87a4",
+        "username": "mo-alawneh",
+        "type": 11,
+        "value": 4,
+        "source": 1,
+        "description": "Test description",
+        "collected_date_time": "2022-12-12T10:12:23.000Z",
+        "added_date": "2023-12-27T22:00:00.000Z",
+        "country": "Palestine",
+        "city": "Jenin",
+        "town": "Jaba"
+    }
+]
+```
+`STATUS Codes: 404 Not Found`
+```json
+{
+    "message": "No records found!"
 }
 ```
