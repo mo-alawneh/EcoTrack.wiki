@@ -36,6 +36,11 @@ Eco-Track is a RESTful API designed for eco-tracking, offering a comprehensive s
 * Reports
 
 ### Enums
+* Users
+* Rating
+* Types
+* Environmental-Data
+* Issues
 
 # Installation
 ```cmd
