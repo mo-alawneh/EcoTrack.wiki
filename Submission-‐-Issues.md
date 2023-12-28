@@ -33,7 +33,7 @@
 }
 ```
 
-## Get All An Issue By ID
+## Get An Issue By ID
 
 #### Endpoint 
 `GET /submission/issues/specific/{id}`
@@ -60,6 +60,52 @@
 }
 ```
 
+`STATUS Codes: 404 Not Found`
+```json 
+{
+    "message": "No issues found!"
+}
+```
+
+## Get All User Issues
+
+#### Endpoint 
+`GET /submission/issues/{username}`
+
+#### Params
+`username: (string, required) The identification of the user`
+
+#### Header
+`Authorization: Bearer {token}`
+
+#### Response
+`STATUS Codes: 200 OK`
+```json 
+[
+    {
+        "id": 2,
+        "name": "Pollution",
+        "description": "7th Octobar war caused a serios major pollution problem in Gaza!",
+        "country": "Palestine",
+        "city": "Gaza",
+        "town": "Rafah",
+        "assessment": 1,
+        "username": "mo-alawneh",
+        "date": "2023-12-26T22:00:00.000Z"
+    },
+    {
+        "id": 4,
+        "name": "Deforestation",
+        "description": "A minor pollution problem is occured in Nablus",
+        "country": "Jordan",
+        "city": "Nablus",
+        "town": "Asira",
+        "assessment": 2,
+        "username": "mo-alawneh",
+        "date": "2023-12-27T22:00:00.000Z"
+    }
+]
+```
 `STATUS Codes: 404 Not Found`
 ```json 
 {
@@ -97,7 +143,7 @@
         "country": "Palestine",
         "city": "Gaza",
         "town": "Rafah",
-        "assessment": 2,
+        "assessment": 1,
         "username": "mo-alawneh",
         "date": "2023-12-26T22:00:00.000Z"
     }
@@ -224,11 +270,11 @@
     {
         "id": 2,
         "name": "Pollution",
-        "description": "test",
+        "description": "7th Octobar war caused a serios major pollution problem in Gaza!",
         "country": "Palestine",
         "city": "Gaza",
         "town": "Rafah",
-        "assessment": 2,
+        "assessment": 1,
         "username": "mo-alawneh",
         "date": "2023-12-26T22:00:00.000Z"
     }
