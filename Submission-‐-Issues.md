@@ -187,6 +187,9 @@
 }
 ```
 `STATUS Codes: 400 Bad Request`
+>
+Review Enums section in Wiki.js documentation
+>
 ```json
 {
     "message": "Invalid assessment"
@@ -219,6 +222,8 @@
 `Authorization: Bearer {token}`
 
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "name" : "Deforestation",
@@ -237,6 +242,9 @@
 ```
 
 `STATUS Codes: 400 Bad Request`
+>
+Review Enums section in Wiki.js documentation
+>
 ```json 
 {
     "message": "Invalid assessment"
@@ -256,6 +264,8 @@
 
 #### Body
 ```json
+Can take multiple fields
+>
 {
     "location" : {
         "country" : "Palestine"
