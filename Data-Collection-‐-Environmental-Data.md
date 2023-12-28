@@ -119,9 +119,11 @@
 }
 ```
 
-## Get All Env-Data
+## Get All User Env-Data
 #### Endpoint
 `GET /data-collection/env-data/{username}`
+#### Params
+`username: (string, required) The Identification of the user`
 #### Header
 `Authorization: Bearer {token}`
 #### Response
@@ -149,3 +151,131 @@
     "message": "User has no records!"
 }
 ```
+
+## Get Env-Data By ID
+#### Endpoint
+`GET /data-collection/env-data/{username}`
+#### Params
+`id: (number, required) The Identification of the Env-Data`
+#### Header
+`Authorization: Bearer {token}`
+#### Response
+`STATUS Codes: 200 OK`
+```json
+{
+    "id": "a3847f4b-2b9d-424e-9bd0-56bd7ec4e62e",
+    "username": "mo-alawneh",
+    "type": 10,
+    "value": 14,
+    "source": 1,
+    "description": "Winter is comming!",
+    "collected_date_time": "2022-04-14T21:00:00.000Z",
+    "added_date": "2023-12-27T22:00:00.000Z",
+    "country": "Palestine",
+    "city": "Nablus",
+    "town": "Asira"
+}
+```
+`STATUS Codes: 404 Not Found`
+```json
+{
+    "message": "EnvData not found!"
+}
+```
+
+## Delete An Env-Data
+#### Endpoint
+`DELETE /data-collection/env-data/{id}`
+#### Params
+`id: (number, required) The Identification of the Env-Data`
+#### Header
+`Authorization: Bearer {token}`
+#### Response
+`STATUS Codes: 204 No Content`
+```json
+{
+    "message": "The recored has been added successfully! "
+}
+```
+
+## Update An Env-Data
+#### Endpoint
+`PATCH /data-collection/env-data/{id}`
+#### Params
+`id: (number, required) The Identification of the Env-Data`
+#### Header
+`Authorization: Bearer {token}`
+#### Body
+```json
+{
+    "data" : {
+        "value" : 15
+    },
+    "location" : {
+        "country" : "Jordan"
+    }
+}
+```
+#### Response
+`STATUS Codes: 200 OK`
+```json
+{
+    "message": "The recored has been added successfully! "
+}
+```
+`STATUS Codes: 400 Bad Request`
+```json
+{
+    "error": "Invalid source!"
+}
+```
+`STATUS Codes: 400 Bad Request`
+```json
+{
+    "error": "You cannot add to a dirty type!"
+}
+```
+
+## Search About Env-Data
+#### Endpoint
+`PATCH /data-collection/env-data`
+#### Header
+`Authorization: Bearer {token}`
+#### Body
+```json
+{
+    "data" : {
+        "source" : "1"
+    }, 
+    "location" : {
+        "country" : "Palestine"
+    }
+}
+```
+#### Response
+`STATUS Codes: 200 OK`
+```json
+[
+{
+        "id": "a3847f4b-2b9d-424e-9bd0-56bd7ec4e62e",
+        "username": "mo-alawneh",
+        "type": 10,
+        "value": 14,
+        "source": 1,
+        "description": "Winter is comming!",
+        "collected_date_time": "2022-04-14T21:00:00.000Z",
+        "added_date": "2023-12-27T22:00:00.000Z",
+        "country": "Palestine",
+        "city": "Nablus",
+        "town": "Asira"
+    }
+]
+```
+`STATUS Codes: 404 Not Found`
+```json
+{
+    "message": "EnvData not found!"
+}
+```
+
+
