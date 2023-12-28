@@ -29,6 +29,9 @@
 }
 ```
 `STATUS Codes: 400 Bad Request`
+>
+Review Enums section in Wiki.js documentation
+>
 ```json
 {
     "error": "Invalid source!"
@@ -61,6 +64,9 @@
 }
 ```
 `STATUS Codes: 400 Bad Request`
+>
+Review Enums section in Wiki.js documentation
+>
 ```json
 {
     "error": "Invalid source!"
@@ -204,6 +210,8 @@
 #### Header
 `Authorization: Bearer {token}`
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "data" : {
@@ -222,6 +230,9 @@
 }
 ```
 `STATUS Codes: 400 Bad Request`
+>
+Review Enums section in Wiki.js documentation
+>
 ```json
 {
     "error": "Invalid source!"
@@ -240,6 +251,8 @@
 #### Header
 `Authorization: Bearer {token}`
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "data" : {
