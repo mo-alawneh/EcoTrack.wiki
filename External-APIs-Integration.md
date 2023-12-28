@@ -1,7 +1,10 @@
 ## Get The Weather Of Your Location
 
 #### Endpoint 
-`GET /wxternal/weather/{username}`
+`GET /external/weather/{username}`
+
+#### Params
+`username: (string, required) The Identification of the user`
 
 #### Header
 `Authorization: Bearer {token}`
@@ -57,4 +60,35 @@
     "wind_dir": 44,
     "wind_spd": 3.3211913
 }
+```
+
+## Get The Weather Of Your Location
+
+#### Endpoint 
+`GET /external/articles/{topic}`
+
+#### Params
+`topic: (string, required) The subject of required articles`
+
+#### Header
+`Authorization: Bearer {token}`
+
+#### Response
+`STATUS Codes: 200 OK`
+```json
+[
+    {
+        "source": {
+            "id": "fortune",
+            "name": "Fortune"
+        },
+        "author": "Jeff Grabow",
+        "title": "The next Silicon Valley may not exist. Here’s what smaller hubs can do to attract VC dollars",
+        "description": "We are seeing some regions begin to reap the benefits of a concerted effort to grow their VC ecosystem, says EY's venture capital leader Jeff Grabow.",
+        "url": "https://fortune.com/2022/05/27/next-silicon-valley-exist-smaller-hubs-attract-vc-dollars-startups-entrepreneurs-ey-jeff-grabow/",
+        "urlToImage": "https://content.fortune.com/wp-content/uploads/2022/05/GettyImages-569354399.jpg?resize=1200,600",
+        "publishedAt": "2022-05-27T13:20:00Z",
+        "content": "Skip to Content"
+    }
+]
 ```
