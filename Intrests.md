@@ -119,6 +119,8 @@
 `Authorization: Bearer {token}`
 
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "threshold" : 15,
@@ -145,6 +147,8 @@
 `Authorization: Bearer {token}`
 
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "threshold" : 15,
