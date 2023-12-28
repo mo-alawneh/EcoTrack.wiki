@@ -79,7 +79,7 @@
 
 ## Register A New User
 #### Endpoint
-`POST /profile/users/{username}`
+`PUT /profile/users/{username}`
 #### Params
 `{username} (string, required): The unique identifier of the user`
 #### Body
