@@ -263,9 +263,9 @@ Review Enums section in Wiki.js documentation
 `Authorization: Bearer {token}`
 
 #### Body
-```json
 Can take multiple fields
 >
+```json
 {
     "location" : {
         "country" : "Palestine"
