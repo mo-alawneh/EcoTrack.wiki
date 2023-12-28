@@ -1,5 +1,3 @@
-# **Issues**
-
 ## Get All Issues
 
 #### Endpoint 
