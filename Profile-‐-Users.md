@@ -1,4 +1,3 @@
-# **Users**
 ## Get All Users
 #### Endpoint
 `GET /profile/users/`
