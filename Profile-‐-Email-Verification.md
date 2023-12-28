@@ -1,4 +1,3 @@
-# **Email Verification**
 ## Verify User Email
 #### Endpoint 
 `GET /profile/verification/{email}`
