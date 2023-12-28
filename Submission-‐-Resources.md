@@ -173,6 +173,8 @@
 `Authorization: Bearer {token}`
 
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "title" : "A.I. in Eco-Systems",
@@ -197,6 +199,8 @@
 `Authorization: Bearer {token}`
 
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "title" : "A.I. in Eco-Systems",
