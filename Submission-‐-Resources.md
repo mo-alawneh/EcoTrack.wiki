@@ -14,14 +14,11 @@
 [
     {
         "id": 2,
-        "name": "Pollution",
-        "description": "7th Octobar war caused a serios major pollution problem in Gaza!",
-        "country": "Palestine",
-        "city": "Gaza",
-        "town": "Rafah",
-        "assessment": 1,
         "username": "mo-alawneh",
-        "date": "2023-12-26T22:00:00.000Z"
+        "title": "AI in eco-systems",
+        "description": "A trending article in eco-system enchancment",
+        "link": "https://www.test.com/ai-eco-sys",
+        "date": "2023-12-27T22:00:00.000Z"
     }
 ]
 ```
@@ -29,17 +26,17 @@
 `STATUS Codes: 404 Not Found`
 ```json 
 {
-    "message": "No issues found!"
+    "message": "No resources found!"
 }
 ```
 
-## Get An Issue By ID
+## Get A Resource By ID
 
 #### Endpoint 
 `GET /submission/resources/specific/{id}`
 
 #### Params
-`id: (number, required) The ID of the issue`
+`id: (number, required) The ID of the resource`
 
 #### Header
 `Authorization: Bearer {token}`
@@ -49,25 +46,22 @@
 ```json 
 {
     "id": 2,
-    "name": "Pollution",
-    "description": "7th Octobar war caused a serios major pollution problem in Gaza!",
-    "country": "Palestine",
-    "city": "Gaza",
-    "town": "Rafah",
-    "assessment": 1,
     "username": "mo-alawneh",
-    "date": "2023-12-26T22:00:00.000Z"
+    "title": "AI in eco-systems",
+    "description": "A trending article in eco-system enchancment",
+    "link": "https://www.test.com/ai-eco-sys",
+    "date": "2023-12-27T22:00:00.000Z"
 }
 ```
 
 `STATUS Codes: 404 Not Found`
 ```json 
 {
-    "message": "No issues found!"
+    "message": "No resource found"
 }
 ```
 
-## Get All User Issues
+## Get All User Resources
 
 #### Endpoint 
 `GET /submission/resources/{username}`
@@ -84,24 +78,10 @@
 [
     {
         "id": 2,
-        "name": "Pollution",
-        "description": "7th Octobar war caused a serios major pollution problem in Gaza!",
-        "country": "Palestine",
-        "city": "Gaza",
-        "town": "Rafah",
-        "assessment": 1,
         "username": "mo-alawneh",
-        "date": "2023-12-26T22:00:00.000Z"
-    },
-    {
-        "id": 4,
-        "name": "Deforestation",
-        "description": "A minor pollution problem is occured in Nablus",
-        "country": "Jordan",
-        "city": "Nablus",
-        "town": "Asira",
-        "assessment": 2,
-        "username": "mo-alawneh",
+        "title": "AI in eco-systems",
+        "description": "A trending article in eco-system enchancment",
+        "link": "https://www.test.com/ai-eco-sys",
         "date": "2023-12-27T22:00:00.000Z"
     }
 ]
@@ -109,11 +89,11 @@
 `STATUS Codes: 404 Not Found`
 ```json 
 {
-    "message": "No issues found!"
+    "message": "No resources found!"
 }
 ```
 
-## Get Recentlly Added Issues
+## Get Recentlly Added Resources
 
 #### Endpoint 
 `GET /submission/resources/time/recent`
@@ -126,26 +106,12 @@
 ```json 
 [
     {
-        "id": 4,
-        "name": "Pollution",
-        "description": "A minor pollution problem is occured in Nablus",
-        "country": "Palestine",
-        "city": "Nablus",
-        "town": "Asira",
-        "assessment": 2,
-        "username": "mo-alawneh",
-        "date": "2023-12-27T22:00:00.000Z"
-    },
-    {
         "id": 2,
-        "name": "Pollution",
-        "description": "7th Octobar war caused a serios major pollution problem in Gaza!",
-        "country": "Palestine",
-        "city": "Gaza",
-        "town": "Rafah",
-        "assessment": 1,
         "username": "mo-alawneh",
-        "date": "2023-12-26T22:00:00.000Z"
+        "title": "AI in eco-systems",
+        "description": "A trending article in eco-system enchancment",
+        "link": "https://www.test.com/ai-eco-sys",
+        "date": "2023-12-27T22:00:00.000Z"
     }
 ]
 ```
@@ -153,15 +119,15 @@
 `STATUS Codes: 404 Not Found`
 ```json 
 {
-    "message": "No issues found!"
+    "message": "No resources found!"
 }
 ```
 
-## Add An Issue
+## Add A Resource
 
 #### Endpoint 
 
-`POST /data-collection/resources`
+`POST /submission/resources`
 
 #### Header
 
@@ -170,38 +136,26 @@
 #### Body
 ```json
 {
-    "name" : "Pollution",
-    "description" : "A minor pollution problem is occured in Nablus",
-    "location" : {
-        "country" : "Palestine",
-        "city" : "Nablus",
-        "town" : "Asira"
-    },
-    "assessment" : 2,
     "username" : "mo-alawneh",
-    "date" : "2023-07-12"
+    "title" : "AI in eco-systems",
+    "description" : "A trending article in eco-system enchancment",
+    "link" : "https://www.test.com/ai-eco-sys"
 }
 ```
 `STATUS Codes: 201 Created`
 ```json
 {
-    "message": "Issue has been created successfully!"
-}
-```
-`STATUS Codes: 400 Bad Request`
-```json
-{
-    "message": "Invalid assessment"
+    "message": "Resource has been created successfully!"
 }
 ```
 
-## Delete An Issue
+## Delete A Resource
 
 #### Endpoint 
 `DELETE /submission/resources/{id}`
 
 #### Params
-`id: (number, required) The ID of the issue`
+`id: (number, required) The ID of the resource`
 
 #### Header
 `Authorization: Bearer {token}`
@@ -210,7 +164,7 @@
 `STATUS Codes: 204 No Content`
 ```
 
-## Update An Issue
+## Update A Resource
 
 #### Endpoint 
 `PATCH /submission/resources/{id}`
@@ -223,60 +177,43 @@
 
 #### Body
 {
-    "name" : "Deforestation",
-    "location" : {
-        "country" : "Jordan"
-    },
-    "assessment" : 2
+    "title" : "A.I. in Eco-Systems",
+    "description" : "A trending article in usage of A.I. eco-system enchancment"
 }
 
 #### Response
 `STATUS Codes: 200 OK`
 ```json 
 {
-    "message": "Issue has been updated successfully! "
+    "message": "Resource updated successfully!"
 }
 ```
 
-`STATUS Codes: 400 Bad Request`
-```json 
-{
-    "message": "Invalid assessment"
-}
-```
-
-## Search About Issues
+## Search About Resources
 
 #### Endpoint 
-`PATCH /submission/resources/{id}`
-
-#### Params
-`id: (number, required) The ID of the issue`
+`PATCH /submission/resources`
 
 #### Header
 `Authorization: Bearer {token}`
 
 #### Body
 {
-    "location" : {
-        "country" : "Palestine"
-    },
-    "assessment" : 2
+    "title" : "A.I. in Eco-Systems",
+    "username" : "mo-alawneh"
 }
+
 #### Response
 `STATUS Codes: 200 OK`
 ```json 
 [
     {
         "id": 2,
-        "name": "Pollution",
-        "description": "7th Octobar war caused a serios major pollution problem in Gaza!",
-        "country": "Palestine",
-        "city": "Gaza",
-        "town": "Rafah",
-        "assessment": 1,
         "username": "mo-alawneh",
-        "date": "2023-12-26T22:00:00.000Z"
+        "title": "A.I. in Eco-Systems",
+        "description": "A trending article in usage of A.I. eco-system enchancment",
+        "link": "https://www.test.com/ai-eco-sys",
+        "date": "2023-12-27T22:00:00.000Z"
     }
 ]
 ```
@@ -284,6 +221,6 @@
 `STATUS Codes: 404 not Found`
 ```json 
 {
-    "message": "Issue not found"
+    "message": "Resource not found"
 }
 ```
