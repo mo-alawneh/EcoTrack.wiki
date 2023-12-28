@@ -1,5 +1,3 @@
-# **Resources**
-
 ## Get All Resources
 
 #### Endpoint 
