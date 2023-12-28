@@ -80,7 +80,7 @@
 #### Endpoint
 `PUT /profile/users/{username}`
 #### Params
-`{username} (string, required): The unique identifier of the user`
+`{username} (string, required): The identification of the user`
 #### Body
 ```json
 {
@@ -113,9 +113,25 @@
     "error": "Username is already used!"
 }
 ```
+Password must be with length >= 10 and contains at least one captial letter, one small letter, one digit and one special character. 
+>
 ```json
 {
     "error": "Weak Password"
+}
+```
+Review Enums section in Wiki.js documentation
+>
+```json
+{
+    "error": "Invalid permission"
+}
+```
+Review Enums section in Wiki.js documentation
+>
+```json
+{
+    "error": "Invalid category"
 }
 ```
 
@@ -142,6 +158,8 @@
 #### Header
 `Authorization: Bearer {token}`
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "name" : {
@@ -160,11 +178,15 @@
 }
 ```
 `STATUS Codes: 400 Bad Request`
+Password must be with length >= 10 and contains at least one captial letter, one small letter, one digit and one special character. 
+>
 ```json
 {
     "error": "Weak Password"
 }
 ```
+Review Enums section in Wiki.js documentation
+>
 ```json
 {
     "error": "Invalid category"
@@ -178,6 +200,8 @@
 #### Header
 `Authorization: Bearer {token}`
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "permission" : 1,
