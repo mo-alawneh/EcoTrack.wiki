@@ -1,5 +1,3 @@
-# **Intrests**
- 
 ## Get An Intrest By ID
 
 #### Endpoint 
