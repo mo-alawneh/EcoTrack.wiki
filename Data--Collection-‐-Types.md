@@ -1,5 +1,3 @@
-# **Types**
-
 ## Get All Types
 
 #### Endpoint 
