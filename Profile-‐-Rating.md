@@ -19,6 +19,8 @@
 }
 ```
 `STATUS Codes: 400 Bad Request`
+Review Enums section in Wiki.js documentation
+>
 ```json
 {
     "error": "Invalid rate"
