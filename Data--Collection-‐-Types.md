@@ -60,9 +60,11 @@
     "error": "A similar type was already added!"
 }
 ```
+Review Enums section in Wiki.js documentation
+>
 ```json
 {
-    "error": "A similar type was already added!"
+    "error": "Invalid overall category!"
 }
 ```
 
@@ -182,6 +184,8 @@
 `Authorization: Bearer {token}`
 
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "name" : "Tempreture",
@@ -205,6 +209,9 @@
 }
 ```
 `STATUS Codes: 400 Bad Request`
+>
+Review Enums section in Wiki.js documentation
+>
 ```json 
 {
     "error": "Invalid overall category!"
@@ -220,6 +227,8 @@
 `Authorization: Bearer {token}`
 
 #### Body
+Can take multiple fields
+>
 ```json
 {
     "name" : "Tempreture",
