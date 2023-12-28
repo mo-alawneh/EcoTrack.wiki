@@ -1,8 +1,5 @@
 #### Endpoint 
-`GET /data-collection/types`
-
-#### Header
-`Authorization: Bearer {token}`
+`GET /charts/`
 
 #### Response
 `STATUS Codes: 200 OK`
