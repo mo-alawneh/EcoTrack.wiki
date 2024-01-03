@@ -3,9 +3,6 @@
 #### Endpoint 
 `GET /submission/resources`
 
-#### Header
-`Authorization: Bearer {token}`
-
 #### Response
 `STATUS Codes: 200 OK`
 ```json 
