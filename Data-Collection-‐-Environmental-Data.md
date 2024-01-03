@@ -158,7 +158,7 @@ Review Enums section in Wiki.js documentation
 
 ## Get Env-Data By ID
 #### Endpoint
-`GET /data-collection/env-data/{username}`
+`GET /data-collection/env-data/{id}`
 #### Params
 `id: (number, required) The Identification of the Env-Data`
 #### Header
