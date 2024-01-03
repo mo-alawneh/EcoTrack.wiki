@@ -175,7 +175,7 @@ Review Enums section in Wiki.js documentation
 ## Update Type Info
 
 #### Endpoint 
-`PATCH /data-collection/types/{id}`
+`POST /data-collection/types/{id}`
 
 #### Params
 `id: (number, required) The ID of the type`
