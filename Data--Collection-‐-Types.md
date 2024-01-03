@@ -279,20 +279,6 @@ Can take multiple fields
 #### Response
 `STATUS Codes: 200 OK`
 ```json 
-[
-    {
-        "id": 10,
-        "name": "Tempreture",
-        "unit": "C",
-        "description": "The speed of winds by m/s",
-        "status": 1,
-        "overall_category": 1
-    }
-]
-
-```
-`STATUS Codes: 200 OK`
-```json 
 {
     "message": "Type has been accepted!"
 }
