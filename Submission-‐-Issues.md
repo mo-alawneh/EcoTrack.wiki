@@ -254,10 +254,7 @@ Review Enums section in Wiki.js documentation
 ## Search About Issues
 
 #### Endpoint 
-`PATCH /submission/issues/{id}`
-
-#### Params
-`id: (number, required) The ID of the issue`
+`PATCH /submission/issues`
 
 #### Header
 `Authorization: Bearer {token}`
