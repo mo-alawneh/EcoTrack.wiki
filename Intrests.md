@@ -138,7 +138,7 @@ Can take multiple fields
 }
 ```
 
-## Search About Resources
+## Search About Intrests
 
 #### Endpoint 
 `PATCH /intrests`
