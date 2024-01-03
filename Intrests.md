@@ -30,7 +30,7 @@
 }
 ```
 
-## Get All User Resources
+## Get All User Intrests
 
 #### Endpoint 
 `GET /submission/resources/{username}`
