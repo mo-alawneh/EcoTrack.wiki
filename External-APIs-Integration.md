@@ -70,9 +70,6 @@
 #### Params
 `topic: (string, required) The subject of required articles`
 
-#### Header
-`Authorization: Bearer {token}`
-
 #### Response
 `STATUS Codes: 200 OK`
 ```json
