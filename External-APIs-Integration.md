@@ -62,7 +62,7 @@
 }
 ```
 
-## Get The Weather Of Your Location
+## Get Last News About A Topic
 
 #### Endpoint 
 `GET /external/articles/{topic}`
