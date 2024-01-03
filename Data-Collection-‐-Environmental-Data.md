@@ -1,8 +1,6 @@
 ## Add A New Env-Data
 #### Endpoint
 `POST /data-collection/env-data`
-#### Header
-`Authorization: Bearer {token}`
 #### Body
 ```json
 {
@@ -248,8 +246,6 @@ Review Enums section in Wiki.js documentation
 ## Search About Env-Data
 #### Endpoint
 `PATCH /data-collection/env-data`
-#### Header
-`Authorization: Bearer {token}`
 #### Body
 Can take multiple fields
 >
