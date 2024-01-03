@@ -283,8 +283,14 @@ Can take multiple fields
     "message": "Type has been accepted!"
 }
 ```
+`STATUS Codes: 400 Bad Request`
+```json 
+{
+    "error": "Invalid Permissions!"
+}
+```
 
-## Accept A Type
+## Reject A Type
 
 #### Endpoint 
 `PATCH /data-collection/types/rejection/{id}`
@@ -305,22 +311,14 @@ Can take multiple fields
 #### Response
 `STATUS Codes: 200 OK`
 ```json 
-[
-    {
-        "id": 10,
-        "name": "Tempreture",
-        "unit": "C",
-        "description": "The speed of winds by m/s",
-        "status": 1,
-        "overall_category": 1
-    }
-]
-
-```
-`STATUS Codes: 200 OK`
-```json 
 {
     "message": "Type has been rejected!"
+}
+```
+`STATUS Codes: 400 Bad Request`
+```json 
+{
+    "error": "Invalid Permissions!"
 }
 ```
 
