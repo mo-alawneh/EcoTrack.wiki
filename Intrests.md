@@ -33,7 +33,7 @@
 ## Get All User Intrests
 
 #### Endpoint 
-`GET /submission/resources/{username}`
+`GET /intrests/{username}`
 
 #### Params
 `username: (string, required) The identification of the user`
